@@ -1,0 +1,12 @@
+{
+  "name": "PDF Split & Rename",
+  "short_name": "PDF Splitter",
+  "description": "Split PDFs by text, keyword or page count and automatically rename the output files.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#050b14",
+  "theme_color": "#07111f",
+  "icons": [
+    {"src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
